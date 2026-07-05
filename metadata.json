@@ -1,0 +1,6 @@
+{
+  "name": "Future Group Signboards",
+  "description": "High-contrast Cyberpunk aesthetic portfolio template for Future Group, HM Advertising, and Energy Sign 3D LED Signboard and Advertisement company.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
